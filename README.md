@@ -53,4 +53,4 @@ The provided unreliable-test patterns are corrected in `CorrectedLegacyTests`: e
 - API and UI tests rely on the public Sauce Demo and Restful Booker services and may require internet access.
 - Checkout assertions use Sauce Demo's current Sauce Labs Backpack price and tax.
 - No exploratory defect is reported without a reproducible observation.
-- AI assistance was used to scaffold this framework.
+
